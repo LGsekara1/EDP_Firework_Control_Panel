@@ -2,6 +2,10 @@
 
 
 
+https://github.com/user-attachments/assets/f7b54794-9e4f-4c8d-b34a-a399a57eb5f0
+
+
+
 
 ## Overview
 The current market for Firework controllers, specially remote firework controllers is in a financially upper level due to the cost and niche demand. Locally for those who cannot afford the system, manual practive is what is being done quite often, which is risky and require more labour. Hence the Remote Firework Controller is an idea proposed by Team Detonators for firework professionals to make their work more convenient and safe.
